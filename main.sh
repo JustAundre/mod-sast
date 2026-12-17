@@ -3,7 +3,7 @@
 # Environment Setup
 #
 cd "$(dirname "${0}")" || exit 1
-[[ -d "./bash-lib" ]] || exit 2
+[[ -d bash-lib ]] || exit 2
 for function in "./bash-lib/"*; do
 	source "${function}"
 done
